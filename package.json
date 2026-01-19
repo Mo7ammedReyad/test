@@ -1,0 +1,27 @@
+{
+  "name": "egypt-electricity-voice-agent",
+  "version": "1.0.0",
+  "description": "AI Voice Agent for Egyptian Electricity Company using Gemini Live API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "gemini",
+    "twilio",
+    "voice-agent",
+    "ai",
+    "fastify"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@fastify/static": "^8.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "fastify": "^5.0.0",
+    "twilio": "^5.0.0",
+    "dotenv": "^16.4.0"
+  }
+}
